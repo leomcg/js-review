@@ -37,3 +37,16 @@ console.log(index);
 
 const editedHobbies = hobbies.map((item) => item + "!");
 console.log(editedHobbies);
+
+const objects = hobbies.map((item) => ({ text: item }));
+console.log(objects);
+
+const numbers = [1, 2, 3];
+
+function transformToObjects(numberArray) {
+  // Todo: Add your logic
+  // should return an array of objects
+  return numberArray.map((item) => ({ val: item }));
+}
+
+console.log(transformToObjects(numbers));
